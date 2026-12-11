@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11 07:58 UTC",
+  "updated_utc": "2026-12-11 20:20 UTC",
   "records": {
     "2026-11-20": {
       "date": "2026-11-20",
@@ -662,6 +662,54 @@
               "net_cr": 180.72,
               "oi_contracts": 1093264,
               "oi_cr": 77634.38
+            }
+          }
+        }
+      }
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "display_date": "11 Dec 2026",
+      "sources": {
+        "NSDL": {
+          "date": "2026-12-11",
+          "display_date": "11 Dec 2026",
+          "source": "NSDL",
+          "usd_inr": 0.0,
+          "summary": {
+            "equity_secondary_cr": 5890.7,
+            "equity_primary_cr": 1096.3,
+            "equity_total_cr": 6987.0,
+            "debt_total_cr": 370.15
+          },
+          "derivatives": {
+            "Index Futures": {
+              "buy_cr": 2292.12,
+              "sell_cr": 1767.73,
+              "net_cr": 524.39,
+              "oi_contracts": 177917,
+              "oi_cr": 30982.38
+            },
+            "Index Options": {
+              "buy_cr": 4669224.64,
+              "sell_cr": 4680669.37,
+              "net_cr": -11444.73,
+              "oi_contracts": 2941189,
+              "oi_cr": 502386.78
+            },
+            "Stock Futures": {
+              "buy_cr": 13609.33,
+              "sell_cr": 17863.06,
+              "net_cr": -4253.73,
+              "oi_contracts": 6133043,
+              "oi_cr": 416836.13
+            },
+            "Stock Options": {
+              "buy_cr": 18867.01,
+              "sell_cr": 19399.07,
+              "net_cr": -532.06,
+              "oi_contracts": 1146393,
+              "oi_cr": 80529.2
             }
           }
         }
